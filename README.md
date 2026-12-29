@@ -208,3 +208,15 @@ própria, sem código copiado.
 ## Licença
 
 MIT — ver [LICENSE](LICENSE).
+
+## Como instalar
+
+```bash
+git clone https://github.com/LUANALSB/kovantu-android-re.git
+cd kovantu-android-re
+python3 -m venv .venv
+.venv/bin/pip install -e .
+.venv/bin/kovantu-android-re --list
+```
+
+Sem argumentos, sobe o servidor MCP para o agente de IA usar.
