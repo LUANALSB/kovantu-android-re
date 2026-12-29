@@ -199,12 +199,6 @@ python3 tests/run_tests.py   # 26 testes
 - Nenhum download automático, nenhuma telemetria, nenhum update-check.
 - Nome fora do registro é recusado pelo servidor.
 
-## Origem
-
-Inspirado no conceito de servidores MCP de engenharia reversa Android
-(ex.: android-re-mcp, MIT). Implementação clean-room, identidade
-própria, sem código copiado.
-
 ## Licença
 
 MIT — ver [LICENSE](LICENSE).
