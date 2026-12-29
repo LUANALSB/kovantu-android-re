@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kovantu-android-re"
+version = "0.2.0"
+description = "Engenharia reversa Android para agentes (MCP + CLI): estatica, descompilar, patch, Frida, mitm, adb — com portao de confirmacao"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[project.scripts]
+kovantu-android-re = "kovantu_android_re.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
